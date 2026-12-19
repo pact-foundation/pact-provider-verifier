@@ -1,4 +1,4 @@
-FROM ruby:3.4.10-alpine
+FROM ruby:4.0.10-alpine@sha256:2683bb75460193a2a7c3bb63189929587a224bcdeeb01247361350a588969208
 
 RUN apk update \
     && apk --no-cache add \
